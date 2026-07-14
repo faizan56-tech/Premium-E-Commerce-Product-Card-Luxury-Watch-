@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap');
+
+body {
+    background-color: #f5f3f0;
+    font-family: 'Inter', sans-serif;
+    color: #3a3a3a;
+    margin: 0;
+    padding: 60px 0;
+}
+
+.card {
+    width: 380px;
+    margin: 0 auto;
+    background-color: #faf9f7;
+    border-radius: 16px;
+    border: 1px solid #ece9e4;
+    padding: 0;
+}
+
+.card-image-wrapper {
+    background-color: #f0eeeb;
+    border-radius: 16px 16px 0 0;
+    padding: 36px 40px 28px 40px;
+    text-align: center;
+}
+
+.card-image-wrapper img {
+    width: 260px;
+    border-radius: 10px;
+}
+
+.card-body {
+    padding: 28px 32px 32px 32px;
+}
+
+.card-brand {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    color: #9a938a;
+    text-align: left;
+    margin: 0 0 8px 0;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.card-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: #2c2c2c;
+    text-align: left;
+    margin: 0 0 6px 0;
+    letter-spacing: 0.3px;
+}
+
+.card-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+    color: #8a8580;
+    text-align: left;
+    margin: 0 0 24px 0;
+    letter-spacing: 0.2px;
+}
+
+.card-divider {
+    border: none;
+    border-top: 1px solid #ece9e4;
+    margin: 0 0 20px 0;
+}
+
+.card-details {
+    margin: 0 0 24px 0;
+    padding: 0;
+}
+
+.detail-row {
+    margin: 0 0 12px 0;
+}
+
+.detail-label {
+    font-size: 10px;
+    font-weight: 500;
+    color: #b0a99f;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    margin: 0 0 2px 0;
+}
+
+.detail-value {
+    font-size: 14px;
+    font-weight: 400;
+    color: #4a4a4a;
+    margin: 0;
+    letter-spacing: 0.2px;
+}
+
+.card-price-section {
+    text-align: left;
+    margin: 0 0 24px 0;
+}
+
+.price-label {
+    font-size: 10px;
+    font-weight: 500;
+    color: #b0a99f;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    margin: 0 0 4px 0;
+}
+
+.price-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #2c2c2c;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 15px 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #faf9f7;
+    background-color: #3a3632;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 0 0 10px 0;
+}
+
+.btn-secondary {
+    width: 100%;
+    padding: 14px 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #6b6560;
+    background-color: transparent;
+    border: 1px solid #ddd8d2;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 0;
+}

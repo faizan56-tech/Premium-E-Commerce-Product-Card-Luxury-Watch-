@@ -11,14 +11,14 @@ body {
 .card {
     width: 380px;
     margin: 0 auto;
-    background-color: #faf9f7;
+    background-color: #3d191f;
     border-radius: 16px;
     border: 1px solid #ece9e4;
     padding: 0;
 }
 
 .card-image-wrapper {
-    background-color: #f0eeeb;
+    background-color: #974c50;
     border-radius: 16px 16px 0 0;
     padding: 36px 40px 28px 40px;
     text-align: center;
@@ -91,7 +91,7 @@ body {
 .detail-value {
     font-size: 14px;
     font-weight: 400;
-    color: #4a4a4a;
+    color: #b38a4d;
     margin: 0;
     letter-spacing: 0.2px;
 }
